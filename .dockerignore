@@ -1,0 +1,35 @@
+# Python environments
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Git
+.git/
+.gitignore
+
+# Testing
+.pytest_cache/
+tests/
+
+# Development files
+.vscode/
+.idea/
+.ipynb_checkpoints/
+
+# Dataset and notebooks
+data/
+notebooks/
+
+# Reports not required by the API
+reports/
+
+# Environment files
+.env
+.env.*
+
+# Documentation
+README.md

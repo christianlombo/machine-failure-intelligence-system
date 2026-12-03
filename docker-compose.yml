@@ -1,0 +1,7 @@
+services:
+  machine-failure-api:
+    build: .
+    container_name: machine-failure-api
+    ports:
+      - "8000:8000"
+    restart: unless-stopped
